@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go JWT Authentication Microservice</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            color: #333;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #ddd;
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 5px solid #333;
+            background-color: #f9f9f9;
+        }
+        .section h2 {
+            color: #333;
+            margin-top: 0;
+        }
+        code {
+            background-color: #eee;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: "Courier New", Courier, monospace;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            color: #777;
+            font-size: 0.9em;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Go JWT Authentication Microservice</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <a href="#overview">Overview</a> |
+            <a href="#features">Key Features</a> |
+            <a href="#tech-stack">Tech Stack</a> |
+            <a href="#documentation">Documentation</a> |
+            <a href="#repository">Repository</a>
+        </nav>
+
+        <section id="overview" class="section">
+            <h2>Overview</h2>
+            <p>
+                This project is an Authentication Microservice built with Go. It provides a secure way for users to register
+                and log in, issuing JSON Web Tokens (JWTs) upon successful authentication. These tokens are then used to
+                authorize access to protected resources in a distributed system, such as an e-commerce platform.
+            </p>
+            <p>
+                The primary goal of this project is to serve as a learning tool for building secure, maintainable, and
+                production-ready microservices, incorporating best practices in software design and security.
+            </p>
+        </section>
+
+        <section id="features" class="section">
+            <h2>Key Features</h2>
+            <ul>
+                <li><strong>User Registration:</strong> Securely register new users.</li>
+                <li><strong>User Login:</strong> Authenticate users and issue JWTs.</li>
+                <li><strong>Password Security:</strong> Uses <code>bcrypt</code> for hashing passwords, ensuring strong protection against common attacks.</li>
+                <li><strong>JWT-based Authentication:</strong> Employs JSON Web Tokens (JWT) for stateless authentication, suitable for microservice architectures. Includes JTI (JWT ID) for better token traceability.</li>
+                <li><strong>Clear Architecture:</strong> Follows principles of clean architecture, separating concerns into domain, application, and infrastructure layers.</li>
+                <li><strong>Comprehensive Documentation:</strong> Includes detailed API specifications and system design documentation.</li>
+                <li><strong>Test Coverage:</strong> Extensive unit and integration tests to ensure reliability.</li>
+                <li><strong>Security Focused:</strong> Designed with security best practices in mind, including considerations for common web vulnerabilities.</li>
+            </ul>
+        </section>
+
+        <section id="tech-stack" class="section">
+            <h2>Tech Stack</h2>
+            <ul>
+                <li><strong>Language:</strong> Go (Golang)</li>
+                <li><strong>Web Framework:</strong> Fiber</li>
+                <li><strong>Database:</strong> MongoDB</li>
+                <li><strong>Password Hashing:</strong> bcrypt</li>
+                <li><strong>Authentication:</strong> JSON Web Tokens (JWT)</li>
+                <li><strong>Containerization:</strong> Docker (Dockerfile provided)</li>
+                <li><strong>Local Development (Planned):</strong> Tilt</li>
+                <li><strong>Deployment (Planned):</strong> Helm charts for Kubernetes</li>
+            </ul>
+        </section>
+
+        <section id="documentation" class="section">
+            <h2>Documentation</h2>
+            <p>
+                For detailed information about the service, including API endpoints, setup instructions, design decisions,
+                and security considerations, please refer to the main project documentation:
+            </p>
+            <p>
+                <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME/blob/main/documentation/authentication_service.md" target="_blank">Authentication Service Detailed Documentation</a>
+            </p>
+            <p>
+                (Note: You'll need to replace <code>YOUR_USERNAME/YOUR_REPOSITORY_NAME</code> with the actual path to your repository once it's on GitHub.)
+            </p>
+             <p>
+                Additional security analysis can be found here: <br>
+                <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME/blob/main/documentation/security_analysis.md" target="_blank">Security Analysis Document</a> (Once created)
+            </p>
+        </section>
+
+        <section id="repository" class="section">
+            <h2>Repository</h2>
+            <p>
+                The source code for this project is hosted on GitHub.
+            </p>
+            <p>
+                <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME" target="_blank">View Project on GitHub</a>
+            </p>
+            <p>
+                (Note: Please update the link above to the correct repository URL.)
+            </p>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+        <p>Go JWT Authentication Microservice - A learning project.</p>
+    </footer>
+</body>
+</html>
