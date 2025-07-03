@@ -45,4 +45,6 @@ var (
 	ErrPasswordLength = errors.New("password must be at least 8 characters")
 	// ErrPasswordFormat is returned when a password is not valid
 	ErrPasswordFormat = errors.New("password must contain at least one uppercase letter, one lowercase letter, one number and one special character")
+	// ErrPasswordHashing is returned when there is an error hashing the password
+	ErrPasswordHashing = errors.New("error hashing password")
 )

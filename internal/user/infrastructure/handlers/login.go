@@ -26,9 +26,13 @@ func (hdl *UserHdl) Login(ctx *fiber.Ctx) error {
 	}
 	authResponse, err := hdl.app.Login(reqBody)
 	if err != nil {
-		hdl.logger.Error(err.Error())
+		hdl.logger.Error("Error during login in handler", "error", err.Error())
+		if err == customErr.ErrInvalidCredentials {
+			return ctx.Status(fiber.StatusUnauthorized).JSON(fiber.Map{"error": err.Error()})
+		}
+		// For other potential errors from the login application logic
 		return ctx.Status(fiber.StatusInternalServerError).JSON(fiber.Map{
-			"error": err.Error(),
+			"error": "An unexpected error occurred during login.",
 		})
 	}
 	return ctx.Status(fiber.StatusOK).JSON(authResponse)

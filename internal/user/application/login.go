@@ -2,6 +2,7 @@ package application
 
 import (
 	"github.com/golang-jwt/jwt/v4"
+	"github.com/google/uuid"
 	"github.com/solrac97gr/go-jwt-auth/internal/user/domain/models"
 	"time"
 )
@@ -26,6 +27,7 @@ func (app *UserApp) Login(credentials *models.AuthRequest) (authToken *models.Au
 		"email":      user.Email,
 		"created_at": user.CreatedAt,
 		"exp":        time.Now().Add(day * time.Duration(config.JWT.ExpiresIn)).Unix(),
+		"jti":        uuid.NewString(), // Add JWT ID claim
 	}
 
 	// Create token
